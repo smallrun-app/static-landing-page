@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corner Crumb, the bakery on Tallow Lane</title>
+  <meta name="description" content="A small neighbourhood bakery in Old Fennick. Sourdough, buns and lunch, baked on the premises from Tuesday to Sunday.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corner Crumb">
+  <meta property="og:title" content="Corner Crumb, the bakery on Tallow Lane">
+  <meta property="og:description" content="Sourdough, buns and lunch, baked on the premises from Tuesday to Sunday.">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#hours">Hours</a>
+      <a href="#find">Find us</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="intro">
+        <h1>Corner Crumb</h1>
+        <p class="lead">The bakery where Tallow Lane meets Mill Street.</p>
+        <p>We are four bakers and one very old oven. We light it at four in the morning, so the first loaves are on the shelf when the door opens. When the shelf is empty, we sweep up and go home.</p>
+      </div>
+
+      <svg class="shop" viewBox="0 0 520 400" role="img" aria-label="A corner shop with a striped awning and a giant loaf on its roof. A pigeon pecks at crumbs outside.">
+        <defs>
+          <pattern id="stripes" y="232" width="40" height="60" patternUnits="userSpaceOnUse">
+            <path class="jam" d="M0 0h20v46a10 10 0 0 1-20 0z"/>
+            <path class="icing" d="M20 0h20v46a10 10 0 0 1-20 0z"/>
+          </pattern>
+        </defs>
+        <circle class="sky-light" cx="455" cy="58" r="34"/>
+
+        <!-- The loaf on the roof -->
+        <path class="ink-line" d="M210 90v50M310 90v50"/>
+        <path class="crust" d="M180 112V66c-20-6-16-46 14-46h132c30 0 34 40 14 46v46z"/>
+        <path class="score" d="M214 34l14 24M253 34l14 24M292 34l14 24"/>
+
+        <!-- The building: two side walls and the cut-off corner -->
+        <path class="wall-side" d="M50 140h420v260H50z"/>
+        <path class="wall" d="M190 140h140v260H190z"/>
+        <path class="ink" d="M38 128h444v14H38z"/>
+        <path class="glow" d="M96 164h48v46H96zM236 164h48v46h-48zM376 164h48v46h-48z"/>
+        <path class="glow" d="M70 296h100v72H70zM350 296h100v72H350zM230 296h60v104h-60z"/>
+        <path class="ink-line" d="M120 164v46M260 164v46M400 164v46M230 356h60M280 340v8"/>
+
+        <!-- Bread in the windows -->
+        <path class="crust" d="M78 368c0-32 42-32 42 0zM126 368c0-24 36-24 36 0zM358 368c0-24 36-24 36 0zM400 368c0-32 42-32 42 0z"/>
+        <path fill="url(#stripes)" d="M40 232h440v60H40z"/>
+
+        <!-- The pigeon and its crumbs -->
+        <path class="pigeon" d="M476 380c-4-22 14-34 34-40-2 24-8 40-24 44z"/>
+        <circle class="pigeon" cx="474" cy="376" r="8"/>
+        <path class="ink-line thin" d="M467 379l-7 5M487 383v17M494 380v20"/>
+        <path class="crumbs" d="M340 397h.1M385 396h.1M420 397h.1M436 396h.1M454 397h.1"/>
+      </svg>
+    </section>
+
+    <section id="menu">
+      <h2>On the shelf</h2>
+
+      <h3>Loaves, from opening time</h3>
+      <ul class="shelf">
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M12 80C2 40 34 20 60 20s58 20 48 60z"/>
+            <path class="score" d="M36 64c2-16 10-26 20-32M60 66c0-14 6-26 14-32M84 66c0-10 2-18 6-24"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Tallow Lane sourdough</strong> <span>£4.80</span></p>
+            <p>Two days in the making, with a dark crust.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M18 80V50C6 46 8 24 26 24h68c18 0 20 22 8 26v30z"/>
+            <path class="seeds" d="M28 34h68M34 42h56"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Seeded tin loaf</strong> <span>£4.20</span></p>
+            <p>Sunflower, linseed and poppy. Makes good toast.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="stick" d="M46 60L38 14M60 60V10M74 60l8-46"/>
+            <path class="score thin" d="M37 26l8-4M39 36l8-4M56 26l8-4M56 36l8-4M75 26l8-4M73 36l8-4"/>
+            <path class="basket" d="M28 46h64l-8 34H36z"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Baguette</strong> <span>£2.40</span></p>
+            <p>Best on the day. Most lose an end on the way home.</p>
+          </div>
+        </li>
+      </ul>
+
+      <h3>Buns, from nine o’clock</h3>
+      <ul class="shelf">
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M18 80c-10-26 10-50 42-50s52 24 42 50z"/>
+            <path class="swirl" d="M60 58c6-6-6-12-12-4s4 18 16 16 18-18 8-26-34-6-40 8-2 18 2 22"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Cinnamon swirl</strong> <span>£3.10</span></p>
+            <p>Soft in the middle, sticky at the edges.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M8 80C6 48 30 28 60 28s54 20 52 52c-12 0-22-4-28-12-14-8-34-8-48 0-6 8-16 12-28 12z"/>
+            <path class="score dark" d="M26 45l14 20M48 31l4 30M72 31l-4 30M94 45L80 65"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Butter croissant</strong> <span>£2.70</span></p>
+            <p>Folded by hand. Leaves flakes on your coat.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <rect class="crust" x="20" y="28" width="80" height="52" rx="26"/>
+            <path class="score" d="M22 56h76"/>
+            <path class="jam" d="M50 42c0-10 20-10 20 0 0 8-4 8-5 16-1 6-6 6-7 0-1-8-8-8-8-16z"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Raspberry doughnut</strong> <span>£2.90</span></p>
+            <p>Filled to order, so the jam is always where it should be.</p>
+          </div>
+        </li>
+      </ul>
+
+      <h3>Lunch, from half past eleven</h3>
+      <ul class="shelf">
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M10 76C14 6 106 6 110 76z"/>
+            <path class="crimp" d="M13 75h94"/>
+            <path class="score" d="M46 42l6 12M60 38v14M74 42l-6 12"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Leek and cheddar pasty</strong> <span>£4.50</span></p>
+            <p>Warm from the oven. Vegetarian.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="crust" d="M10 80l50-58 50 58z"/>
+            <path class="crumb" d="M22 76l38-44 38 44z"/>
+            <path class="leaf" d="M12 66q6-8 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0v7H12z"/>
+            <path class="jam" d="M16 73h88v5H16z"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Sandwich of the day</strong> <span>£5.60</span></p>
+            <p>On our own bread. Ask what is in it; it changes.</p>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 120 80" aria-hidden="true">
+            <path class="cup-handle" d="M82 44c20-4 20 22-4 20"/>
+            <path class="cup" d="M32 36h54c0 24-8 38-20 38H52c-12 0-20-14-20-38zM24 74h70v6H24z"/>
+            <path class="steam" d="M50 28c-6-8 6-10 0-18M66 28c-6-8 6-10 0-18"/>
+          </svg>
+          <div>
+            <p class="ticket"><strong>Coffee or tea</strong> <span>£2.60</span></p>
+            <p>30p less if you bring your own cup.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <div class="visit">
+      <section id="hours">
+        <h2>Opening hours</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Open</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday to Friday</th><td>7:00 to 16:00</td></tr>
+            <tr><th scope="row">Saturday</th><td>7:30 to 14:00</td></tr>
+            <tr><th scope="row">Sunday</th><td>8:00 to 13:00</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="find">
+        <h2>How to find us</h2>
+        <address>
+          Corner Crumb<br>
+          14 Tallow Lane, Old Fennick<br>
+          <a href="tel:+441632960142">01632 960142</a><br>
+          <a href="mailto:hello@cornercrumb.example">hello@cornercrumb.example</a>
+        </address>
+        <h3>Six minutes from the station</h3>
+        <ol>
+          <li>Leave by the clock-tower exit and turn left.</li>
+          <li>Follow Mill Street over the footbridge, with the canal below you.</li>
+          <li>Pass the bookshop with the green door.</li>
+          <li>Stop at the red and white awning. If you smell soap, you are at the launderette, one door too far.</li>
+        </ol>
+        <p>There are bike hoops on the Mill Street side. The door is wide and has no step.</p>
+      </section>
+    </div>
+
+    <section id="questions">
+      <h2>Asked over the counter</h2>
+      <div class="answers">
+        <div>
+          <h3>Can you keep a loaf for me?</h3>
+          <p>Yes. Call or write before noon the day before, and we put your name on it. We hold it until an hour before we close.</p>
+        </div>
+        <div>
+          <h3>Do you bake without gluten or nuts?</h3>
+          <p>No. Everything comes from one small kitchen that is full of flour, and we use nuts and sesame. Please do not risk it if you have an allergy.</p>
+        </div>
+        <div>
+          <h3>Do you make birthday cakes?</h3>
+          <p>We make one kind: a lemon sponge for ten people, for £32. Order it three days ahead and tell us the name to write on top.</p>
+        </div>
+        <div>
+          <h3>What happens to the bread you do not sell?</h3>
+          <p>The next morning it is half price, in the basket by the till. What is left after that becomes breadcrumbs, £1.50 a bag.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Corner Crumb is a made-up bakery. Its address, phone number and email address are made up too.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,185 @@
+/* Colours: a sunny morning in light mode, the hour before dawn in dark mode. */
+:root {
+  color-scheme: light dark;
+
+  --ink: #3b1230;
+  --paper: #fffdf8;
+  --butter: #ffd45e;
+  --plum: #4a1539;
+  --on-plum: #ffeec2;
+  --mint: #d3e8cf;
+  --plank: #8a4a22;
+  --price: #a8123e;
+
+  /* Used only in the drawings */
+  --wall: #fff3d6;
+  --wall-side: #f0cf9c;
+  --outline: #3b1230;
+  --glow: #7d3a5c;
+  --sky-light: #fff6d8;
+  --pigeon: #6d6a86;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ffeac2;
+    --paper: #1b1220;
+    --butter: #2a1c46;
+    --plum: #451535;
+    --mint: #17302a;
+    --plank: #a86434;
+    --price: #ffb35c;
+
+    --wall: #6a4a78;
+    --wall-side: #523a66;
+    --outline: #130b1c;
+    --glow: #ffc64d;
+    --sky-light: #f4ecd4;
+    --pigeon: #a5a3c4;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--butter);
+  color: var(--ink);
+  font: 1.125rem/1.55 Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans", sans-serif;
+}
+
+h1, h2, h3, .lead, .ticket {
+  font-family: Superclarendon, "Bookman Old Style", "URW Bookman", "Georgia Pro", Georgia, serif;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h1 { margin: 0; font-size: clamp(3rem, 1.6rem + 6vw, 6rem); line-height: 0.95; letter-spacing: -0.03em; }
+h2 { margin: 0 0 1.5rem; font-size: clamp(2rem, 1.5rem + 2vw, 3.25rem); letter-spacing: -0.02em; }
+h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+p { margin: 0 0 1rem; max-width: 38rem; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 0.15em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Colour runs from edge to edge; the content stays within 70rem. */
+header, .hero, #menu, .visit, #questions, footer {
+  padding-inline: max(1.25rem, (100% - 70rem) / 2);
+}
+
+.skip { position: absolute; left: 1.25rem; top: -5rem; padding: 0.5rem 1rem; background: var(--ink); color: var(--paper); }
+.skip:focus { top: 0.5rem; outline-color: var(--ink); }
+
+nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; padding-block: 1rem; }
+nav a { padding-block: 0.4rem; }
+
+/* Hero: the shop stands on the line where the menu begins. */
+.hero { display: grid; gap: 2rem; padding-top: 1.5rem; border-bottom: 8px solid var(--plank); }
+.lead { font-size: 1.4rem; margin-block: 1.25rem; }
+.shop { display: block; width: 100%; max-width: 40rem; margin-inline: auto; }
+
+/* Menu: every row is a shelf. On a phone each product has its own. */
+#menu { padding-block: 4rem 2rem; background: var(--paper); }
+#menu h3 { margin-top: 2.5rem; }
+.shelf { margin: 0; padding: 0; list-style: none; }
+.shelf li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; align-items: end; border-bottom: 8px solid var(--plank); }
+.shelf li > div { padding-block: 1rem; }
+.shelf svg { display: block; width: 100%; }
+.shelf p { margin: 0; }
+.ticket { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 0.75rem; }
+.shelf .ticket { margin-bottom: 0.25rem; }
+.ticket span { color: var(--price); font-weight: bold; }
+
+/* Hours and directions */
+.visit { display: grid; gap: 3rem; padding-block: 4rem; background: var(--plum); color: var(--on-plum); }
+#hours {
+  align-self: start;
+  padding: 2rem 1.25rem;
+  background: var(--butter);
+  color: var(--ink);
+  /* Somebody has taken a bite out of the corner. */
+  mask: radial-gradient(circle at 100% 0, transparent 3.5rem, black 3.55rem);
+}
+#hours h2 { padding-right: 2.5rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.6rem 0; border-top: 2px solid; text-align: left; vertical-align: top; }
+thead th { border: 0; }
+tbody th { padding-right: 1rem; font-weight: normal; }
+td { font-weight: bold; white-space: nowrap; }
+address { margin-bottom: 2rem; font-style: normal; overflow-wrap: anywhere; }
+address a { display: inline-block; padding-block: 0.15rem; }
+#find ol { margin: 1rem 0 1.5rem; padding-left: 2.25rem; border-left: 8px dotted var(--on-plum); }
+#find li { padding-block: 0.35rem; }
+
+/* Questions */
+#questions { padding-block: 4rem 3rem; background: var(--mint); }
+.answers { display: grid; gap: 1.5rem 4rem; }
+
+footer { padding-block: 1.5rem; }
+footer p { margin: 0; }
+
+/* 404.html */
+.lost { min-height: 100vh; align-content: center; }
+.lost svg { width: 100%; max-width: 30rem; }
+
+@media (min-width: 48rem) {
+  .hero { grid-template-columns: 1fr 1.1fr; }
+  .intro { align-self: center; padding-bottom: 2rem; }
+  .shop { align-self: end; }
+
+  .shelf { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .shelf li { display: block; border: 0; }
+  .shelf svg { height: 9rem; border-bottom: 8px solid var(--plank); }
+  .shelf li > div { padding: 0.75rem 1.5rem 0 0; }
+
+  .visit { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
+  #hours { padding: 2.5rem; }
+  .answers { grid-template-columns: 1fr 1fr; }
+}
+
+/* Drawings */
+svg path { stroke-linecap: round; stroke-linejoin: round; }
+.ink { fill: var(--outline); }
+.ink-line { fill: none; stroke: var(--outline); stroke-width: 5; }
+.wall { fill: var(--wall); }
+.wall-side { fill: var(--wall-side); }
+.glow { fill: var(--glow); }
+.sky-light { fill: var(--sky-light); }
+.pigeon { fill: var(--pigeon); }
+.crust { fill: #cf7a30; }
+.crumb { fill: #fbe3b0; }
+.jam { fill: #c21d4b; }
+.icing { fill: #fff6e6; }
+.leaf { fill: #6f9a45; }
+.basket { fill: #8d5a2b; }
+.cup { fill: #4f8f8b; }
+.score, .seeds, .crumbs, .stick, .swirl, .crimp, .cup-handle, .steam { fill: none; stroke: #fbe3b0; stroke-width: 5; }
+.score.dark, .swirl { stroke: #8a4416; }
+.seeds { stroke-dasharray: 1 11; }
+.crumbs { stroke: #cf7a30; stroke-width: 8; }
+.stick { stroke: #cf7a30; stroke-width: 13; }
+.crimp { stroke: #e39a4e; stroke-width: 10; stroke-dasharray: 0.1 11.6; }
+.cup-handle { stroke: #4f8f8b; }
+.steam { stroke: var(--ink); stroke-width: 3; }
+.thin { stroke-width: 3; }
+
+@media print {
+  :root { --ink: #000; --paper: #fff; --butter: #fff; --plum: #fff; --on-plum: #000; --mint: #fff; --plank: #000; --price: #000; }
+  body { font-size: 10.5pt; }
+  header, .skip, svg { display: none !important; }
+  h1 { font-size: 32pt; }
+  h2 { font-size: 18pt; margin-bottom: 0.5rem; }
+  h3, .lead { font-size: 12pt; margin-block: 0 0.4rem; }
+  .ticket { font-size: 10pt; }
+  .hero, .shelf li { display: block; border: 0; }
+  .shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .shelf li > div { padding: 0; }
+  #menu, .visit, #questions { padding-block: 1rem; }
+  #menu h3 { margin-top: 1rem; }
+  address { margin-bottom: 1rem; }
+  #find ol { margin-block: 0.5rem; }
+  #hours { padding: 0; mask: none; }
+  .visit, .answers { grid-template-columns: 1fr 1fr; gap: 1rem 2rem; }
+  h2, h3 { break-after: avoid; }
+  li, tr, .answers > div { break-inside: avoid; }
+}

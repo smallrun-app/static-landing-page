@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A slice of bread with one corner bitten off -->
+  <rect width="64" height="64" rx="14" fill="#a8123e"/>
+  <path fill="#ffd45e" d="M16 54V32C6 28 8 12 22 12h14a9 9 0 0 0 8 11 9 9 0 0 0 10 6c-1 2-3 3-6 4v21z"/>
+  <path stroke="#ffd45e" stroke-width="5" stroke-linecap="round" d="M50 12h.1M56 20h.1"/>
+</svg>
